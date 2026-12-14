@@ -25,9 +25,10 @@ final class Theme {
 		PRESETS.put("hospital", new String[] {
 			"#D8E6E8", "#FF6B6B", "#5E8E94", "#FF6B6B", "#122228", "#0A1519", "#F2FAFB", "#FF8E8E",
 			"#FF8E8E", "#5EC2B7", "#D8E6E8", "#FF6B6B", "#162A32", "#0C181D"});
-		PRESETS.put("medic", new String[] {
-			"#FFFFFF", "#FF595E", "#BCE0EA", "#FF595E", "#EBF6F9", "#CBE6EE", "#0D2530", "#C9182B",
-			"#0A3647", "#FF595E", "#FFFFFF", "#FF595E", "#EBF6F9", "#CBE6EE"});
+			PRESETS.put("medic", new String[] {
+			"#FFFFFF", "#FF595E", "#BCE0EA", "#FF595E", "#EBF6F9", "#CBE6EE", "#E63946", "#FF1E38",
+			"#D62828", "#FF595E", "#FFFFFF", "#FF595E", "#EBF6F9", "#CBE6EE"});
+
 	}
 
 	final int border, borderHot, inner, corner, bgTop, bgBottom, text, textHover;
