@@ -26,8 +26,8 @@ final class Theme {
 			"#D8E6E8", "#FF6B6B", "#5E8E94", "#FF6B6B", "#122228", "#0A1519", "#F2FAFB", "#FF8E8E",
 			"#FF8E8E", "#5EC2B7", "#D8E6E8", "#FF6B6B", "#162A32", "#0C181D"});
 		PRESETS.put("medic", new String[] {
-			"#48CAE4", "#FF595E", "#1D4E68", "#FF595E", "#091822", "#0F293A", "#FFFFFF", "#FFD166",
-			"#90E0EF", "#FF595E", "#48CAE4", "#FFFFFF", "#0D2230", "#07131B"});
+			"#FFFFFF", "#FF595E", "#BCE0EA", "#FF595E", "#EBF6F9", "#CBE6EE", "#0D2530", "#C9182B",
+			"#0A3647", "#FF595E", "#FFFFFF", "#FF595E", "#EBF6F9", "#CBE6EE"});
 	}
 
 	final int border, borderHot, inner, corner, bgTop, bgBottom, text, textHover;
